@@ -1,0 +1,8 @@
+package bridge;
+
+public class RasterRenderer implements Renderer{
+    
+    public void renderCircle(float radius){
+        System.out.println("Drawing a circle of radius " + radius + " in pixels");
+    }
+}

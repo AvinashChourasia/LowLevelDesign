@@ -1,0 +1,30 @@
+package builder;
+
+
+// Product
+public class House {
+    
+    private String foundation;
+    private String structure;
+    private String roof;
+    private boolean hasGarden;
+
+    public void setFoundation(String foundation){
+        this.foundation = foundation;
+    }
+    public void setStructure(String structure){
+        this.structure = structure;
+    }
+    public void setRoof(String roof){
+        this.roof = roof;
+    }
+    public void setHasGarden(boolean hasGarden){
+        this.hasGarden = hasGarden;
+    }
+
+    @Override
+    public String toString(){
+        return "House [foundation=" + foundation + ", structure=" + structure +
+               ", roof=" + roof + ", garden=" + hasGarden + "]";
+    }
+}
